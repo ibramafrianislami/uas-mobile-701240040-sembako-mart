@@ -1,0 +1,13 @@
+﻿# Gradle cache and build files
+/.gradle/
+/captures/
+/local.properties
+.cxx/
+
+# Generated files
+GeneratedPluginRegistrant.java
+
+# Signing keys and secrets
+key.properties
+**/*.keystore
+**/*.jks

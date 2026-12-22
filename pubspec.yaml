@@ -1,0 +1,39 @@
+name: sembako_mart
+description: "Aplikasi Belanja Kebutuhan Sembako Online"
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.13.3
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+  provider: ^6.1.6
+  sqflite: ^2.4.7
+  path: ^1.9.1
+  path_provider: ^2.1.5
+  shared_preferences: ^2.5.6
+  intl: ^0.20.3
+  image_picker: ^1.2.4
+  flutter_svg: ^2.6.0
+  cryptography: ^2.9.0
+
+  # PDF laporan penjualan dan invoice
+  pdf: ^3.11.3
+  printing: ^5.14.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/
