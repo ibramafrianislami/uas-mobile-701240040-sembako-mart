@@ -5,16 +5,14 @@
 
 ## Deskripsi Aplikasi
 
-SEMBAKO MART merupakan aplikasi mobile untuk membantu masyarakat membeli kebutuhan sembako secara praktis melalui perangkat Android.
-
-Aplikasi ini menyediakan fitur pengelolaan produk, kategori, keranjang belanja, pemesanan, serta pengelolaan transaksi oleh administrator.
+SEMBAKO MART merupakan aplikasi mobile berbasis Android yang dikembangkan untuk membantu masyarakat membeli kebutuhan sembako secara praktis. Aplikasi ini menyediakan layanan belanja bagi pelanggan serta fasilitas pengelolaan produk dan pesanan bagi administrator.
 
 ## Tujuan Aplikasi
 
 - Mempermudah pelanggan mencari dan membeli kebutuhan sembako.
 - Membantu pengelolaan produk dan stok barang.
 - Mempermudah pencatatan pesanan dan transaksi.
-- Menyediakan laporan penjualan untuk administrator.
+- Mendukung administrator dalam memantau penjualan.
 
 ## Fitur Aplikasi
 
@@ -22,25 +20,25 @@ Aplikasi ini menyediakan fitur pengelolaan produk, kategori, keranjang belanja, 
 
 - Registrasi dan login.
 - Melihat kategori dan daftar produk.
-- Mencari produk.
-- Melihat detail produk.
+- Mencari dan melihat detail produk.
 - Menambahkan produk ke keranjang.
 - Mengatur jumlah barang.
-- Checkout dan membuat pesanan.
-- Melihat riwayat pesanan.
-- Melihat detail pesanan.
+- Melakukan checkout dan membuat pesanan.
+- Memilih metode pembayaran yang tersedia.
+- Melihat riwayat dan detail pesanan.
+- Mengelola profil dan alamat.
 
 ### 2. Fitur Administrator
 
 - Login administrator.
-- Dashboard admin.
+- Melihat dashboard admin.
 - Mengelola kategori produk.
 - Menambah, mengubah, dan menghapus produk.
 - Mengelola stok barang.
 - Melihat pesanan pelanggan.
 - Memperbarui status pesanan.
 - Melihat laporan penjualan.
-- Membuat laporan dalam format PDF.
+- Membuat laporan PDF.
 
 ## Teknologi yang Digunakan
 
@@ -55,38 +53,69 @@ Aplikasi ini menyediakan fitur pengelolaan produk, kategori, keranjang belanja, 
 ## Struktur Proyek
 
 ```text
-lib/
-|-- core/
-|-- models/
-|-- repositories/
-|-- routes/
-|-- screens/
-|-- services/
-|-- main.dart
-
-assets/
-|-- images/
-
-test/
+sembako_mart/
+├── android/
+├── assets/
+│   └── images/
+├── lib/
+│   ├── core/
+│   ├── models/
+│   ├── repositories/
+│   ├── routes/
+│   ├── screens/
+│   ├── services/
+│   └── main.dart
+├── screenshots/
+├── test/
+├── pubspec.yaml
+└── README.md
 ```
+
+## Screenshot Aplikasi
+
+Berikut merupakan dokumentasi tampilan aplikasi SEMBAKO MART.
+
+### Halaman Pelanggan
+
+| Login | Registrasi |
+|---|---|
+| ![Login](screenshots/01_login.png) | ![Registrasi](screenshots/02_register.png) |
+
+| Beranda | Kategori |
+|---|---|
+| ![Beranda](screenshots/03_home.png) | ![Kategori](screenshots/04_kategori.png) |
+
+| Daftar Produk | Keranjang |
+|---|---|
+| ![Produk](screenshots/05_produk.png) | ![Keranjang](screenshots/06_keranjang.png) |
+
+| Checkout | Riwayat Pesanan |
+|---|---|
+| ![Checkout](screenshots/07_checkout.png) | ![Riwayat Pesanan](screenshots/08_riwayat_pesanan.png) |
+
+### Halaman Administrator
+
+| Dashboard Admin | Pengelolaan Produk |
+|---|---|
+| ![Dashboard Admin](screenshots/09_admin_dashboard.png) | ![Produk Admin](screenshots/10_admin_produk.png) |
 
 ## Persyaratan Sistem
 
-- Flutter SDK 3.x
-- Dart SDK 3.x
-- Visual Studio Code
-- Android SDK
-- Perangkat Android atau emulator
+- Flutter SDK yang sesuai dengan versi proyek.
+- Dart SDK yang sesuai dengan versi Flutter.
+- Visual Studio Code.
+- Android SDK.
+- Perangkat Android atau Android Emulator.
 
 ## Cara Menjalankan Aplikasi
 
 1. Clone repository:
 
    ```bash
-   git clone URL_REPOSITORY
+   git clone https://github.com/ibramafrianislami/uas-mobile-701240040-sembako-mart.git
    ```
 
-2. Masuk ke folder proyek:
+2. Masuk ke direktori proyek:
 
    ```bash
    cd sembako_mart
@@ -106,39 +135,39 @@ test/
 
 ## Pengujian Aplikasi
 
-Untuk memeriksa kode:
+Pemeriksaan kode menggunakan perintah:
 
 ```bash
 flutter analyze
 ```
 
-Untuk menjalankan pengujian:
+Pengujian aplikasi menggunakan perintah:
 
 ```bash
 flutter test
 ```
 
+Hasil pemeriksaan terakhir menunjukkan tidak terdapat masalah pada proses analisis kode dan seluruh pengujian yang tersedia berhasil dijalankan.
+
 ## Identitas Pengembang
 
-- Nama: Ibram Afrian Islami
-- NIM: 701240040
-- Kelas: [Isi Kelas]
-- Program Studi: Sistem Informasi
-- Fakultas: Sains dan Teknologi
-- Universitas: UIN Sulthan Thaha Saifuddin Jambi
-
-## Screenshot Aplikasi
-
-Screenshot aplikasi akan ditampilkan pada folder `screenshots/`.
+- **Nama:** Ibram Afrian Islami
+- **NIM:** 701240040
+- **Kelas:** 5 B
+- **Program Studi:** Sistem Informasi
+- **Fakultas:** Sains dan Teknologi
+- **Universitas:** UIN Sulthan Thaha Saifuddin Jambi
+- **Mata Kuliah:** Pemrograman Mobile
+- **Tahun:** 2026
 
 ## Download APK
 
-APK versi release akan tersedia pada GitHub Releases setelah proses publikasi selesai.
+File APK versi release akan disediakan melalui GitHub Releases setelah proses publikasi aplikasi selesai.
 
 ## Video Demonstrasi
 
-Tautan video demonstrasi aplikasi akan ditambahkan setelah video selesai dibuat.
+Tautan video demonstrasi aplikasi akan ditambahkan setelah proses perekaman dan publikasi selesai.
 
 ## Lisensi
 
-Proyek ini dibuat untuk memenuhi tugas Ujian Akhir Semester mata kuliah Pemrograman Mobile.
+Proyek SEMBAKO MART dikembangkan untuk memenuhi tugas Ujian Akhir Semester mata kuliah Pemrograman Mobile.
