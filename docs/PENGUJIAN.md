@@ -12,7 +12,7 @@ Pengujian dilakukan untuk memeriksa kondisi kode program, memastikan pengujian o
 - Framework: Flutter
 - Bahasa pemrograman: Dart
 - Database: SQLite
-- Tanggal pengujian otomatis: 23 Desember 2026
+- Tanggal pengujian otomatis: 24 Desember 2026
 - Tanggal pengujian manual: 24 Desember 2026
 
 ## 3. Pengujian Analisis Kode
@@ -37,7 +37,18 @@ Hasil:
 
     All tests passed!
 
-Keterangan: Seluruh pengujian otomatis yang tersedia berhasil dijalankan.
+Jumlah pengujian: 6 pengujian berhasil.
+
+Pengujian otomatis mencakup:
+
+1. Memastikan aplikasi SEMBAKO MART dapat ditampilkan.
+2. Memastikan tema aplikasi menggunakan Material 3.
+3. Memeriksa konfigurasi warna tema aplikasi.
+4. Memeriksa ketersediaan route pelanggan.
+5. Memeriksa ketersediaan route administrator.
+6. Memastikan nama route tidak kosong.
+
+Keterangan: Seluruh enam pengujian otomatis berhasil dijalankan tanpa kegagalan.
 
 ## 5. Pengujian Manual
 
@@ -58,7 +69,9 @@ Pengujian manual dilakukan secara langsung melalui Android Emulator pada 24 Dese
 
 ## 6. Kesimpulan
 
-Berdasarkan hasil pengujian, Flutter Analyzer tidak menemukan masalah pada kode program dan seluruh pengujian otomatis yang tersedia berhasil dijalankan.
+Berdasarkan hasil pengujian, Flutter Analyzer tidak menemukan masalah pada kode program dan seluruh enam pengujian otomatis berhasil dijalankan.
+
+Pengujian otomatis mencakup pemeriksaan tampilan awal aplikasi, konfigurasi tema, dan ketersediaan route pelanggan serta administrator.
 
 Pengujian manual menunjukkan bahwa fitur utama pelanggan, mulai dari login, menampilkan produk, pengelolaan keranjang, hingga checkout dan riwayat pesanan, telah berhasil dijalankan pada Android Emulator.
 
