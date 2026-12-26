@@ -161,6 +161,12 @@ Video demonstrasi aplikasi SEMBAKO MART dapat ditonton melalui tautan berikut:
 
 [Tonton Video Demonstrasi SEMBAKO MART](https://drive.google.com/file/d/1PON18aBwCmDDMGuu3Pq_TL7hFEymJ1-f/view?usp=drive_link)
 
+## Laporan UAS
+
+Laporan proyek SEMBAKO MART untuk memenuhi tugas Ujian Akhir Semester mata kuliah Pemrograman Mobile dapat diakses melalui tautan berikut:
+
+[Download Laporan UAS SEMBAKO MART (PDF)](https://drive.google.com/file/d/1G6B34pFNdBxpHlS00LpA3OAImV0d8b07/view?usp=drive_link)
+
 ## Identitas Pengembang
 
 - **Nama:** Ibram Afrian Islami
